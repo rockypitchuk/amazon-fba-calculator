@@ -47,13 +47,29 @@ tr.total td{font-weight:800;border-top:2px solid var(--ink)}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
 @media(max-width:560px){.head-nav a:last-child{display:none}.head-nav a{padding:8px 6px;font-size:13.5px}}
 @media print{.site-head,.actions,.saved-wrap{display:none}.grid{grid-template-columns:1fr}body{background:#fff}.card{box-shadow:none}}
+
+/* unified SellerBench header */
+.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #E6DCCB;color-scheme:light}
+.site-head .in{max-width:1140px;margin:0 auto;padding:0 18px;height:64px;display:flex;align-items:center;gap:14px}
+@media(min-width:760px){.site-head .in{padding:0 24px}}
+.site-head .wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1C1917;font-weight:800;font-size:19px;letter-spacing:-.03em;white-space:nowrap}
+.site-head .wordmark .bench{color:#BC3F0A}
+.site-head .wordmark svg{display:block;flex:none}
+.site-head .head-nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.site-head .head-nav a{color:#1C1917;font-weight:600;font-size:14.5px;text-decoration:none;padding:10px;border-radius:10px;white-space:nowrap}
+.site-head .head-nav a:hover{background:#F2EBE0}
+.site-head .head-nav a[aria-current="page"]{color:#BC3F0A}
+@media(max-width:760px){.site-head .head-nav .nav-extra{display:none}.site-head .head-nav a{padding:8px 6px;font-size:13.5px}.site-head .wordmark{font-size:17px}.site-head .wordmark svg{width:28px;height:28px}}
+@media(max-width:420px){.site-head .head-nav a{padding:8px 4px;font-size:12.5px}.site-head .in{gap:8px;padding:0 12px}}
 </style>
 </head>
 <body>
-<header class="site-head"><div class="in">
-<a class="wordmark" href="https://sellerbench.co.uk/"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><rect x="1" y="6" width="28" height="5" rx="2" fill="#FF5C1A"/><rect x="4" y="13" width="4" height="8" fill="#1C1917"/><rect x="22" y="13" width="4" height="8" fill="#1C1917"/></svg>Seller<span class="bench">Bench</span></a>
-<nav class="head-nav" aria-label="Main"><a href="https://sellerbench.co.uk/">Home</a><a href="https://sellerbench.co.uk/ebay-profit-calculator/">eBay calculator</a><a href="https://sellerbench.co.uk/suppliers.html">Suppliers</a></nav>
-</div></header>
+<header class="site-head">
+  <div class="in">
+    <a class="wordmark" href="https://sellerbench.co.uk/" aria-label="SellerBench home"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M14 18h36"/><path d="M14 28h36"/></g><rect x="9" y="36" width="46" height="7" rx="3.5" fill="#FF5C1A"/><g stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M17 43v10"/><path d="M47 43v10"/></g></svg><span>Seller<span class="bench">Bench</span></span></a>
+    <nav class="head-nav" aria-label="Main"><a href="https://sellerbench.co.uk/#tools">Tools</a><a href="https://sellerbench.co.uk/ebay-profit-calculator/">eBay</a><a href="https://sellerbench.co.uk/amazon-fba-calculator/" aria-current="page">Amazon</a><a href="https://sellerbench.co.uk/suppliers.html" class="nav-extra">Suppliers</a><a href="https://sellerbench.co.uk/about.html" class="nav-extra">About</a></nav>
+  </div>
+</header>
 <main class="wrap">
 <section class="hero"><p class="eyebrow">Amazon UK · FBA vs FBM</p>
 <h1>Same product. Two routes. <span class="accent">One winner.</span></h1>
