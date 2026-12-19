@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon FBA vs FBM Profit Calculator UK | SellerBench</title>
+<meta name="description" content="Compare Amazon UK FBA and FBM profit side by side: referral fees, fulfilment, storage, digital services fee, VAT, returns and break-even price.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF7F2;--surface:#fff;--surface2:#F2EBE0;--ink:#1C1917;--muted:#6E6459;--line:#E6DCCB;--brand:#FF5C1A;--brand-dark:#E04A0C;--brand-ink:#BC3F0A;--brand-tint:#FDEEE2;--good:#177245;--bad:#B3261E;--radius:20px;--shadow:0 1px 2px rgba(35,28,20,.05),0 16px 40px -18px rgba(35,28,20,.16);--font:"Plus Jakarta Sans",system-ui,sans-serif;--serif:"Newsreader",Georgia,serif;--mono:"IBM Plex Mono",monospace;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55}
+a{color:var(--brand-ink)}:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.site-head .in{max-width:1120px;margin:0 auto;padding:0 18px;height:64px;display:flex;align-items:center;gap:14px}
+.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:19px;letter-spacing:-.03em}
+.wordmark .bench{color:var(--brand-ink)}.head-nav{margin-left:auto;display:flex;gap:4px}
+.head-nav a{color:var(--ink);font-weight:600;font-size:14.5px;text-decoration:none;padding:10px;border-radius:10px}
+.hero{padding:52px 0 26px}.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-ink);margin:0 0 14px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(36px,6vw,58px);line-height:1.08;margin:0 0 16px;max-width:16em}h1 .accent{color:var(--brand-ink)}
+.lede{font-size:clamp(16px,2.4vw,19px);color:var(--muted);max-width:44em;margin:0}
+.grid{display:grid;grid-template-columns:400px 1fr;gap:22px;align-items:start;padding:26px 0 60px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.card h2{font-family:var(--serif);font-size:24px;margin:0 0 4px}.sub{color:var(--muted);font-size:14px;margin:0 0 16px}
+fieldset{border:0;border-top:1px solid var(--line);margin:18px 0 0;padding:16px 0 0}legend{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-ink);padding:0 8px 0 0}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}.f1{display:grid;gap:12px}
+label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px}label .hint{font-weight:400;color:var(--muted)}
+input,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);font:inherit;font-size:15px;color:var(--ink)}
+.check{display:flex;gap:9px;align-items:flex-start;font-weight:600;font-size:14px}.check input{width:auto;margin-top:4px;accent-color:var(--brand)}
+.btn{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer}
+.btn:hover{background:var(--brand-dark)}.btn.ghost{background:var(--surface2);color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.winner{background:var(--brand-tint);border:1px solid #F5C9A8;border-radius:var(--radius);padding:18px 22px;margin-bottom:18px;font-size:17px}
+.winner strong{font-size:20px}
+.routes{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:640px){.routes{grid-template-columns:1fr}}
+.route h3{font-family:var(--serif);font-size:26px;margin:0}.route .tag{font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.profit{font-family:var(--serif);font-size:42px;font-weight:600;line-height:1.1;margin:10px 0 2px}.profit.pos{color:var(--good)}.profit.neg{color:var(--bad)}
+.kpis{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13.5px;margin-bottom:14px}.kpis b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}td{padding:7px 0;border-top:1px solid var(--line)}td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:800;border-top:2px solid var(--ink)}
+.note{font-size:13px;color:var(--muted)}
+.saved li{margin:6px 0}.saved button{margin-left:8px}
+.about{padding:10px 0 70px}.about h2{font-family:var(--serif);font-size:30px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
+@media(max-width:560px){.head-nav a:last-child{display:none}.head-nav a{padding:8px 6px;font-size:13.5px}}
+@media print{.site-head,.actions,.saved-wrap{display:none}.grid{grid-template-columns:1fr}body{background:#fff}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="site-head"><div class="in">
+<a class="wordmark" href="https://sellerbench.co.uk/"><svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><rect x="1" y="6" width="28" height="5" rx="2" fill="#FF5C1A"/><rect x="4" y="13" width="4" height="8" fill="#1C1917"/><rect x="22" y="13" width="4" height="8" fill="#1C1917"/></svg>Seller<span class="bench">Bench</span></a>
+<nav class="head-nav" aria-label="Main"><a href="https://sellerbench.co.uk/">Home</a><a href="https://sellerbench.co.uk/ebay-profit-calculator/">eBay calculator</a><a href="https://sellerbench.co.uk/suppliers.html">Suppliers</a></nav>
+</div></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow">Amazon UK · FBA vs FBM</p>
+<h1>Same product. Two routes. <span class="accent">One winner.</span></h1>
+<p class="lede">Compare FBA and FBM profit side by side with UK referral fees, fulfilment, storage, the 2% digital services fee, VAT and returns included. Change any figure and the verdict updates instantly.</p></section>
+
+<div class="grid">
+<form class="card" id="calc" aria-label="Calculator inputs">
+<h2>Your product</h2><p class="sub">Prefilled with a worked example — replace with your own figures.</p>
+<div class="f">
+<div><label for="price">Sale price (£, incl. VAT)</label><input id="price" type="number" step="0.01" min="0" value="14.99"></div>
+<div><label for="delivery">Delivery charged to buyer, FBM (£)</label><input id="delivery" type="number" step="0.01" min="0" value="3.49"></div>
+<div><label for="cost">Product cost per unit (£)</label><input id="cost" type="number" step="0.01" min="0" value="4.20"></div>
+<div><label for="costVat">Cost is</label><select id="costVat"><option value="ex">Excluding VAT</option><option value="inc">Including VAT</option></select></div>
+<div><label for="category">Category</label><select id="category">
+<option value="beauty" selected>Beauty, Health &amp; Baby</option><option value="home">Home</option>
+<option value="grocery">Grocery</option><option value="vitamins">Vitamins &amp; Pet Food</option>
+<option value="clothing">Clothing</option><option value="electronics">Consumer Electronics &amp; Computers</option>
+<option value="kitchen">Kitchen</option><option value="other">Everything Else / most categories</option></select></div>
+<div><label for="vatRate">VAT rate</label><select id="vatRate"><option value="0.20" selected>20%</option><option value="0.05">5%</option><option value="0">0%</option></select></div>
+</div>
+<div class="f1" style="margin-top:12px"><label class="check"><input type="checkbox" id="vatReg" checked> I am VAT-registered <span class="hint">(VAT on fees and cost is reclaimable)</span></label></div>
+
+<fieldset><legend>FBA</legend><div class="f1">
+<div><label for="tier">Size tier &amp; weight band</label><select id="tier"></select></div>
+<div class="f"><div><label for="feeOverride">Manual fulfilment fee (£ ex VAT) <span class="hint">optional</span></label><input id="feeOverride" type="number" step="0.01" min="0" placeholder="Auto"></div>
+<div><label for="inbound">Inbound shipping to Amazon / unit (£)</label><input id="inbound" type="number" step="0.01" min="0" value="0.35"></div>
+<div><label for="volume">Unit volume (cubic feet)</label><input id="volume" type="number" step="0.01" min="0" value="0.08"></div>
+<div><label for="months">Months in storage</label><input id="months" type="number" step="0.5" min="0" value="1.5"></div></div>
+<label class="check"><input type="checkbox" id="peak"> Peak fulfilment rates (15 Oct – 14 Jan, +£0.12 parcels)</label>
+<label class="check"><input type="checkbox" id="peakStorage"> Peak storage rate Oct–Dec (£1.51/ft³)</label>
+</div></fieldset>
+
+<fieldset><legend>FBM &amp; other costs</legend><div class="f">
+<div><label for="postage">FBM postage (£)</label><input id="postage" type="number" step="0.01" min="0" value="3.20"></div>
+<div><label for="packaging">Packaging (£)</label><input id="packaging" type="number" step="0.01" min="0" value="0.45"></div>
+<div><label for="returns">Returns rate (%)</label><input id="returns" type="number" step="0.5" min="0" max="100" value="4"></div>
+<div><label for="ppc">PPC / ad cost per sale (£) <span class="hint">optional</span></label><input id="ppc" type="number" step="0.01" min="0" value="0"></div>
+<div><label for="plan">Selling plan</label><select id="plan"><option value="pro" selected>Professional (£25/month)</option><option value="ind">Individual (£0.75/sale)</option><option value="none">Exclude plan cost</option></select></div>
+<div><label for="units">Units sold per month <span class="hint">for plan cost</span></label><input id="units" type="number" step="1" min="1" value="200"></div>
+</div></fieldset>
+<div class="actions"><button type="button" class="btn" id="saveBtn">Save calculation</button>
+<button type="button" class="btn ghost" id="copyBtn">Copy summary</button>
+<button type="button" class="btn ghost" onclick="window.print()">Print</button></div>
+<p class="note" id="copyMsg" role="status"></p>
+<div class="saved-wrap"><h3>Saved calculations</h3><ul class="saved" id="savedList"></ul></div>
+</form>
+
+<section aria-live="polite">
+<div class="winner" id="winner"></div>
+<div class="routes">
+<article class="card route" id="fbaCard"></article>
+<article class="card route" id="fbmCard"></article>
+</div>
+<p class="note" style="margin-top:14px">Fees shown excluding VAT. If you are VAT-registered, VAT on Amazon fees is reclaimable and is not a cost; if you are not, fees cost you the VAT-inclusive amount and that is what the profit figures use. Low-Price FBA rates apply automatically at £20 or under (incl. VAT). Estimates only — check your exact fee in Seller Central before committing stock.</p>
+</section>
+</div>
+
+<section class="about"><h2>How the maths works</h2>
+<p><strong>Referral fee</strong> is charged on the total price the buyer pays, including delivery and VAT. Most categories are 15% (minimum £0.25). Beauty, Health and Baby: 8% at £10 or under, otherwise 15%. Home: 8% at £20 or under, otherwise 15%. Grocery and Vitamins/Pet Food: 5% at £10 or under, otherwise 15% (grocery has no minimum). Clothing: 5% up to £15, 10% £15–£20, 15% above £20. Consumer Electronics and Computers: 7%. Kitchen and Everything Else: 15%.</p>
+<p><strong>FBA fulfilment</strong> uses UK non-peak rates excluding VAT, from £1.83 (light envelope) to £3.58 (standard parcel 11.9kg), oversize from £3.49. Low-Price FBA (items £20 or under incl. VAT) runs £1.46–£2.70 and is applied automatically. A 2% fuel and logistics surcharge on the fulfilment fee applies from 2 November 2026 and is included. Peak rates (15 October – 14 January) add roughly £0.11–£0.13 on parcels.</p>
+<p><strong>Storage</strong> (standard size): £0.76 per cubic foot January–September, £1.51 October–December. <strong>Digital Services Fee:</strong> 2% on Amazon fees for UK sellers. <strong>VAT:</strong> Amazon charges 20% VAT on its fees. Registered sellers reclaim it; unregistered sellers bear it, and the calculator switches accordingly so VAT is never double-counted. Returns are modelled as an expected cost: the share of orders returned loses the sale and costs the fulfilment or postage again.</p>
+<h2>Sources &amp; fee-change log</h2>
+<p>UK fee data checked December 2026 against Amazon UK pricing summaries: <a href="https://socialcommerceaccountants.com">Social Commerce Accountants</a>, <a href="https://ecomenable.com">Ecom Enable</a> and <a href="https://theinnercirclefba.com">The Inner Circle FBA</a> (checked 8 December 2026). Always confirm against <a href="https://sellercentral.amazon.co.uk">Seller Central</a> for your exact ASIN.</p>
+<ul><li>8 Dec 2026 — fee tables set from the sources above, including the 2% fuel/logistics surcharge from 2 Nov 2026 and Low-Price FBA rates.</li></ul>
+</section>
+</main>
+<footer><div class="wrap">SellerBench — tools for UK e-commerce sellers. Estimates only, not financial advice.</div></footer>
+<script>
+const TIERS=[
+["Light envelope · 20g",1.83,1.46],["Light envelope · 100g",2.08,1.56],
+["Standard envelope · 210g",2.10,1.58],["Standard envelope · 460g",2.16,1.62],
+["Large envelope",2.72,1.95],["Extra-large envelope",2.94,2.10],
+["Small parcel · 150g",2.91,2.05],["Small parcel · 400g",3.00,2.12],
+["Small parcel · 1.4kg",3.05,2.18],["Small parcel · 3.9kg",3.27,2.35],
+["Standard parcel · 150g",2.94,2.08],["Standard parcel · 1kg",3.10,2.25],
+["Standard parcel · 3kg",3.30,2.42],["Standard parcel · 11.9kg",3.58,2.70],
+["Oversize · from",3.49,2.70]];
+const tierSel=document.getElementById('tier');
+TIERS.forEach((t,i)=>{const o=document.createElement('option');o.value=i;o.textContent=t[0]+' — £'+t[1].toFixed(2);if(i===6)o.selected=true;tierSel.appendChild(o);});
+const $=id=>document.getElementById(id);
+const num=id=>{const v=parseFloat($(id).value);return isNaN(v)?0:v;};
+const gbp=v=>(v<0?'−£':'£')+Math.abs(v).toFixed(2);
+function referralRate(cat,total){
+  switch(cat){
+    case 'beauty': return total<=10?0.08:0.15;
+    case 'home': return total<=20?0.08:0.15;
+    case 'grocery': case 'vitamins': return total<=10?0.05:0.15;
+    case 'clothing': return total<=15?0.05:(total<=20?0.10:0.15);
+    case 'electronics': return 0.07;
+    default: return 0.15;
+  }
+}
+function calc(route,priceOverride){
+  const price=priceOverride!==undefined?priceOverride:num('price');
+  const delivery=route==='fbm'?num('delivery'):0;
+  const total=price+delivery, vat=num('vatRate'), reg=$('vatReg').checked, cat=$('category').value;
+  const revenue=reg?total/(1+vat):total;
+  let costPaid=$('costVat').value==='inc'?num('cost'):num('cost')*(1+vat);
+  const cost=reg?costPaid/(1+vat):costPaid;
+  let referral=referralRate(cat,total)*total;
+  if(cat!=='grocery') referral=Math.max(referral,0.25);
+  let fulfil=0,storage=0,ship=0;
+  if(route==='fba'){
+    const t=TIERS[+tierSel.value];
+    fulfil=num('feeOverride')>0?num('feeOverride'):(price<=20?t[2]:t[1]);
+    if($('peak').checked&&t[0].includes('parcel'))fulfil+=0.12;
+    fulfil*=1.02; // fuel/logistics surcharge
+    storage=num('volume')*($('peakStorage').checked?1.51:0.76)*num('months');
+    ship=num('inbound');
+  }else{ ship=num('postage')+num('packaging'); }
+  const plan=$('plan').value==='pro'?25/Math.max(1,num('units')):($('plan').value==='ind'?0.75:0);
+  const dsf=0.02*(referral+fulfil+storage+plan);
+  const amazonFeesExVat=referral+fulfil+storage+plan+dsf;
+  const vatOnFees=0.20*amazonFeesExVat;
+  const feesCost=reg?amazonFeesExVat:amazonFeesExVat+vatOnFees;
+  const ppc=num('ppc');
+  let profit=revenue-cost-feesCost-ship-ppc;
+  const r=Math.min(100,Math.max(0,num('returns')))/100;
+  const returnCost=route==='fba'?fulfil:num('postage');
+  const profitAfterReturns=(1-r)*profit-r*returnCost;
+  return {route,price,delivery,total,revenue,cost,referral,fulfil,storage,ship,plan,dsf,amazonFeesExVat,vatOnFees,feesCost,ppc,profit:profitAfterReturns,margin:total>0?profitAfterReturns/total*100:0,roi:cost>0?profitAfterReturns/cost*100:0};
+}
+function breakEven(route){
+  let lo=0,hi=10000;
+  if(calc(route,hi).profit<0)return null;
+  for(let i=0;i<60;i++){const mid=(lo+hi)/2;calc(route,mid).profit<0?lo=mid:hi=mid;}
+  return hi;
+}
+function renderRoute(el,c,title,tag){
+  const be=breakEven(c.route);
+  const rows=[
+    ['Revenue '+( $('vatReg').checked?'(ex VAT)':'(as received)'),c.revenue],
+    ['Product cost',-c.cost],
+    ['Referral fee',-c.referral],
+  ];
+  if(c.route==='fba'){rows.push(['FBA fulfilment (incl. 2% surcharge)',-c.fulfil]);rows.push(['Storage',-c.storage]);rows.push(['Inbound shipping',-c.ship]);}
+  else rows.push(['Postage + packaging',-c.ship]);
+  rows.push(['Selling plan',-c.plan]);
+  rows.push(['Digital services fee (2%)',-c.dsf]);
+  if(!$('vatReg').checked)rows.push(['VAT on Amazon fees (not reclaimable)',-c.vatOnFees]);
+  if(c.ppc>0)rows.push(['PPC / ad cost',-c.ppc]);
+  el.innerHTML='<span class="tag">'+tag+'</span><h3>'+title+'</h3>'+
+   '<div class="profit '+(c.profit>=0?'pos':'neg')+'">'+gbp(c.profit)+'</div><div class="note">net profit per unit, after expected returns</div>'+
+   '<div class="kpis"><span>Margin <b>'+c.margin.toFixed(1)+'%</b></span><span>ROI on cost <b>'+c.roi.toFixed(0)+'%</b></span><span>Break-even <b>'+(be===null?'—':gbp(be))+'</b></span></div>'+
+   '<table>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+gbp(r[1])+'</td></tr>').join('')+
+   '<tr class="total"><td>Total Amazon fees (ex VAT)</td><td>'+gbp(c.amazonFeesExVat)+'</td></tr>'+
+   '<tr class="total"><td>Net profit</td><td>'+gbp(c.profit)+'</td></tr></table>';
+}
+let lastSummary='';
+function update(){
+  const fba=calc('fba'),fbm=calc('fbm');
+  renderRoute($('fbaCard'),fba,'FBA','Fulfilled by Amazon');
+  renderRoute($('fbmCard'),fbm,'FBM','Fulfilled by merchant');
+  const diff=Math.abs(fba.profit-fbm.profit);
+  const winner=fba.profit===fbm.profit?'Dead heat':(fba.profit>fbm.profit?'FBA wins':'FBM wins');
+  $('winner').innerHTML='<strong>'+winner+'</strong> — '+(diff<0.005?'both routes earn the same per unit.':gbp(diff)+' more profit per unit than '+(fba.profit>fbm.profit?'FBM':'FBA')+'.')+
+   ' FBA '+gbp(fba.profit)+' vs FBM '+gbp(fbm.profit)+' per unit at '+gbp(num('price'))+'.';
+  lastSummary='Amazon UK FBA vs FBM — price '+gbp(num('price'))+': FBA profit '+gbp(fba.profit)+'/unit ('+fba.margin.toFixed(1)+'% margin), FBM profit '+gbp(fbm.profit)+'/unit ('+fbm.margin.toFixed(1)+'% margin). '+winner+' by '+gbp(diff)+'. SellerBench calculator.';
+}
+document.querySelectorAll('#calc input,#calc select').forEach(e=>e.addEventListener('input',update));
+$('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText(lastSummary);$('copyMsg').textContent='Summary copied.';}catch(e){$('copyMsg').textContent=lastSummary;}};
+const KEY='sellerbench-amazon-saved-v1';
+function loadSaved(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+function renderSaved(){
+  const list=$('savedList');list.innerHTML='';
+  loadSaved().forEach((s,i)=>{
+    const li=document.createElement('li');li.textContent=s.label;
+    const load=document.createElement('button');load.type='button';load.className='btn ghost';load.textContent='Load';
+    load.onclick=()=>{Object.entries(s.values).forEach(([k,v])=>{const e=$(k);if(e){if(e.type==='checkbox')e.checked=v;else e.value=v;}});update();window.scrollTo({top:0,behavior:'smooth'});};
+    const del=document.createElement('button');del.type='button';del.className='btn ghost';del.textContent='Delete';
+    del.onclick=()=>{const a=loadSaved();a.splice(i,1);localStorage.setItem(KEY,JSON.stringify(a));renderSaved();};
+    li.append(load,del);list.appendChild(li);
+  });
+}
+$('saveBtn').onclick=()=>{
+  const values={};document.querySelectorAll('#calc input,#calc select').forEach(e=>values[e.id]=e.type==='checkbox'?e.checked:e.value);
+  const a=loadSaved();a.unshift({label:new Date().toLocaleDateString('en-GB')+' · '+gbp(num('price'))+' · '+$('category').selectedOptions[0].textContent,values});
+  localStorage.setItem(KEY,JSON.stringify(a.slice(0,20)));renderSaved();$('copyMsg').textContent='Calculation saved on this device.';
+};
+update();renderSaved();
+</script>
+</body>
+</html>
